@@ -1,2 +1,2 @@
 # link-to-pane
-Link to pane binary distribution
+Link to Pane binary distribution
