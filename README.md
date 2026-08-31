@@ -30,6 +30,7 @@ You also need [Link to Windows](https://play.google.com/store/apps/details?id=co
 - **Notifications** — Android alerts on your Mac, with history, per-app mute, and copy-code for OTPs
 - **Photo library** — browse Camera and Screenshots; drag to Finder for an optimized image
 - **File transfers** — send originals over Wi‑Fi with the companion app (Mac ↔ phone)
+- **Contacts sync** — access your phone contacts on Mac, integrated with other Mac apps like Mail or iCloud
 
 Clipboard, notifications, media, telemetry, and photos use Microsoft's encrypted relay — not our servers. File transfers run on your local Wi‑Fi once the devices are paired.
 
